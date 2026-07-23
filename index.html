@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sweet Blossom Café</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+
+
+
+body{
+    background-color:#F5E8DC;
+    color:#4B2E2E;
+}
+
+/* HEADER */
+
+header{
+    background-color:#6D2932;
+    padding:20px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+    color:#F8F1E9;
+}
+
+nav ul{
+    list-style:none;
+}
+
+nav ul li{
+    display:inline;
+    margin:15px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#F3DCC3;
+    font-weight:bold;
+    font-size:18px;
+}
+
+nav ul li a:hover{
+    color:#ffffff;
+}
+
+/* HERO SECTION */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background-image:url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background-color:#7B2D3B;
+    padding:12px 25px;
+    color:white;
+    text-decoration:none;
+    border-radius:25px;
+    font-size:18px;
+}
+
+.btn:hover{
+    background-color:#5E1F2A;
+}
+
+/* QUOTES SECTION */
+
+.quotes{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.quotes h2{
+    margin-bottom:30px;
+    font-size:35px;
+    color:#5A2E2E;
+}
+
+.quote-box{
+    background-color:#EFE1D3;
+    margin:20px auto;
+    padding:20px;
+    width:80%;
+    border-radius:15px;
+    box-shadow:0px 0px 10px #d3c0b3;
+}
+
+.quote-box p{
+    font-size:20px;
+    font-style:italic;
+}
+
+/* MENU SECTION */
+
+.menu{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.menu h2{
+    margin-bottom:40px;
+    font-size:35px;
+    color:#5A2E2E;
+}
+
+.menu-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background-color:#FFF8F2;
+    width:250px;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0px 0px 10px #d8c2b5;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#6D2932;
+}
+
+.price{
+    color:#7B2D3B;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+/* RESERVATION */
+
+.reservation{
+    padding:60px 20px;
+    background-color:#EAD7C5;
+    text-align:center;
+}
+
+.reservation h2{
+    margin-bottom:30px;
+    font-size:35px;
+    color:#5A2E2E;
+}
+
+form{
+    max-width:500px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:10px;
+    border:1px solid #c8b6aa;
+    background-color:#FFFDFB;
+}
+
+button{
+    background-color:#7B2D3B;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+button:hover{
+    background-color:#5E1F2A;
+}
+
+/* CONTACT */
+
+.contact{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:25px;
+    font-size:35px;
+    color:#5A2E2E;
+}
+
+.contact p{
+    margin:10px;
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background-color:#6D2932;
+    color:#F8F1E9;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <h1>☕ Fluffy Whisk Café</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#quotes">Quotes</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <h2>Welcome to Fluffy Whisk Café 🌸</h2>
+
+    <p>
+        A cozy corner filled with warm coffee,
+        sweet conversations, and unforgettable memories.
+    </p>
+
+    <a href="#menu" class="btn">Explore Menu</a>
+
+</section>
+
+<!-- QUOTES SECTION -->
+
+<section class="quotes" id="quotes">
+
+    <h2>A balanced life is coffee in one hand and dessert in the other.</h2>
+
+    <div class="quote-box">
+        <p>
+            “Good food is all the sweeter when shared with good friends.”
+        </p>
+    </div>
+
+    <div class="quote-box">
+        <p>
+            “All you need is love… and tiramisu.”
+        </p>
+    </div>
+
+    <div class="quote-box">
+        <p>
+            “Espresso yourself.”
+        </p>
+    </div>
+
+    <div class="quote-box">
+        <p>
+            “Dessert calories don’t count.”
+        </p>
+    </div>
+
+</section>
+
+<!-- MENU SECTION -->
+
+<section class="menu" id="menu">
+
+    <h2>🍰 Our Special Menu</h2>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <h3>Vanilla Latte</h3>
+            <p>
+                Creamy milk with rich espresso and vanilla flavor.
+            </p>
+            <p class="price">$4.50</p>
+        </div>
+<div class="card">
+<h3>cold brew coffee</h3>
+<p>brewed slowly in cold water for hours, naturally smoother and less bitter.
+</p>
+<p class="price">$5.0</p>
+</div>
+<div class="card">
+<h3>matcha latte</h3>
+<p>japaneese green tea powder from speically grown tea leaves it can be served hot or ice</p>
+<p class="price">$7.0</p>
+</div>
+
+
+        <div class="card">
+            <h3>Nutella croissants</h3>
+            <p>
+                crispy bread filled with loads of nutella.
+            </p>
+            <p class="price">$6.00</p>
+        </div>
+
+        <div class="card">
+            <h3>Tiramisu</h3>
+            <p>
+             Tiramisu is a rich Italian dessert made with layers of coffee-soaked ladyfingers, creamy mascarpone cheese, and cocoa powder.
+             It has a soft, creamy texture with a sweet coffee flavor. 
+            </p>
+            <p class="price">$5.50</p>
+        </div>
+
+        <div class="card">
+            <h3>Caramel Macchiato</h3>
+            <p>
+               Caramel macchiato is a creamy coffee drink with espresso, milk, vanilla syrup, and caramel drizzle.
+            </p>
+            <p class="price">$4.00</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RESERVATION SECTION -->
+
+<section class="reservation" id="reservation">
+
+    <h2>📅 Reserve Your Table</h2>
+
+    <form>
+
+        <input type="text" placeholder="Enter Your Name" required>
+
+        <input type="email" placeholder="Enter Your Email" required>
+
+        <input type="date" required>
+
+        <input type="time" required>
+
+        <input type="number" placeholder="Number of Guests" min="1" max="10">
+
+        <textarea rows="5" placeholder="Special Requests"></textarea>
+
+        <button type="submit">Book Now</button>
+
+    </form>
+
+</section>
+
+<!-- REMARKS SECTION -->
+
+<section class="reservation">
+
+    <h2>📝 Share Your thoughts</h2>
+
+    <form>
+
+        <input type="text" placeholder="Your Name">
+
+        <textarea rows="6"
+        placeholder="Tell us about your experience at fluffy whisk Café"></textarea>
+
+        <button type="submit">Submit Remark</button>
+
+    </form>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+
+    <h2>📞 Contact Us</h2>
+
+    <p>📍 Street 10, Blossom Avenue, Islamabad</p>
+
+    <p>📧 Fluffywhiskcafe@gmail.com</p>
+
+    <p>📱 +92 300 1234567</p>
+
+    <p>⏰ Open Daily: 9:00 AM - 11:00 PM</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Fluffy Whisk Café 🌸 |
+        Sip,Breathe,Repeat ☕
+    </p>
+
+</footer>
+
+</body>
+</html>
